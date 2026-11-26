@@ -1,0 +1,31 @@
+{
+  "profiles": {
+    "client1": {
+      "name": "Cliente 1 - TIE Huellas",
+      "province": "Barcelona",
+      "procedure_name": "POLICÍA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) INICIAL, RENOVACIÓN, DUPLICADO Y LEY 14/2013",
+      "status": "error",
+      "url": null,
+      "last_check": "2026-11-26T12:01:18+00:00",
+      "logs": [
+        "[12:00:44] Opening ICPPLUS home page...",
+        "[12:00:58] Selecting province 'Barcelona'...",
+        "[12:01:18] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x600dafc1ecaa <unknown>\n#1 0x600daf552cc5 <unknown>\n#2 0x600daf5987df <unknown>\n#3 0x600daf598971 <unknown>\n#4 0x600daf5d6734 <unknown>\n#5 0x600daf5d4db3 <unknown>\n#6 0x600daf5d46c1 <unknown>\n#7 0x600daf58f557 <unknown>\n#8 0x600daf58e86e <unknown>\n#9 0x600daf58f341 <unknown>\n#10 0x600dafbe179c <unknown>\n#11 0x600dafbdffcd <unknown>\n#12 0x600dafbcadf5 <unknown>\n#13 0x600dafbe0c0a <unknown>\n#14 0x600dafbb3b99 <unknown>\n#15 0x600dafc09318 <unknown>\n#16 0x600dafc094b5 <unknown>\n#17 0x600dafc1d633 <unknown>\n#18 0x74937fcabdeb <unknown>\n#19 0x74937fd3f4dc <unknown>\n"
+      ]
+    },
+    "client2": {
+      "name": "Cliente 2 - TIE Huellas",
+      "province": "Barcelona",
+      "procedure_name": "POLICÍA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) INICIAL, RENOVACIÓN, DUPLICADO Y LEY 14/2013",
+      "status": "error",
+      "url": null,
+      "last_check": "2026-11-26T12:01:54+00:00",
+      "logs": [
+        "[12:01:20] Opening ICPPLUS home page...",
+        "[12:01:34] Selecting province 'Barcelona'...",
+        "[12:01:54] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x64c1a9a83caa <unknown>\n#1 0x64c1a93b7cc5 <unknown>\n#2 0x64c1a93fd7df <unknown>\n#3 0x64c1a93fd971 <unknown>\n#4 0x64c1a943b734 <unknown>\n#5 0x64c1a9439db3 <unknown>\n#6 0x64c1a94396c1 <unknown>\n#7 0x64c1a93f4557 <unknown>\n#8 0x64c1a93f386e <unknown>\n#9 0x64c1a93f4341 <unknown>\n#10 0x64c1a9a4679c <unknown>\n#11 0x64c1a9a44fcd <unknown>\n#12 0x64c1a9a2fdf5 <unknown>\n#13 0x64c1a9a45c0a <unknown>\n#14 0x64c1a9a18b99 <unknown>\n#15 0x64c1a9a6e318 <unknown>\n#16 0x64c1a9a6e4b5 <unknown>\n#17 0x64c1a9a82633 <unknown>\n#18 0x7bb2750abdeb <unknown>\n#19 0x7bb27513f4dc <unknown>\n"
+      ]
+    }
+  },
+  "last_run": "2026-11-26T12:01:56+00:00"
+}
