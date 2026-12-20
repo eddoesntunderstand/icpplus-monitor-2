@@ -6,11 +6,10 @@
       "procedure_name": "POLICÍA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) INICIAL, RENOVACIÓN, DUPLICADO Y LEY 14/2013",
       "status": "error",
       "url": null,
-      "last_check": "2026-12-20T14:53:48+00:00",
+      "last_check": "2026-12-20T19:13:32+00:00",
       "logs": [
-        "[14:53:16] Opening ICPPLUS home page...",
-        "[14:53:28] Selecting province 'Barcelona'...",
-        "[14:53:48] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x562d3622beaa <unknown>\n#1 0x562d35a6fb15 <unknown>\n#2 0x562d35ab2141 <unknown>\n#3 0x562d35ab2341 <unknown>\n#4 0x562d35aef474 <unknown>\n#5 0x562d35aedae3 <unknown>\n#6 0x562d35aed2f9 <unknown>\n#7 0x562d35aa8ec7 <unknown>\n#8 0x562d35aa81df <unknown>\n#9 0x562d35aa8cb1 <unknown>\n#10 0x562d361e647c <unknown>\n#11 0x562d361ee5fb <unknown>\n#12 0x562d361d7968 <unknown>\n#13 0x562d361ef22e <unknown>\n#14 0x562d361bf8e9 <unknown>\n#15 0x562d36216758 <unknown>\n#16 0x562d362168f9 <unknown>\n#17 0x562d3622a53e <unknown>\n#18 0x7f599fcabf2b <unknown>\n#19 0x7f599fd3f65c <unknown>\n"
+        "[19:12:32] Opening ICPPLUS home page...",
+        "[19:13:32] Browser/WebDriver error: Message: timeout: Timed out receiving message from renderer: -0.001\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x558b6c4d4eaa <unknown>\n#1 0x558b6bd18b15 <unknown>\n#2 0x558b6bd0875d <unknown>\n#3 0x558b6bd084ce <unknown>\n#4 0x558b6bd06a6b <unknown>\n#5 0x558b6bd06fef <unknown>\n#6 0x558b6bd128c6 <unknown>\n#7 0x558b6bd23b30 <unknown>\n#8 0x558b6bd07927 <unknown>\n#9 0x558b6bd07648 <unknown>\n#10 0x558b6bd239fd <unknown>\n#11 0x558b6bd9623e <unknown>\n#12 0x558b6bd51ec7 <unknown>\n#13 0x558b6bd511df <unknown>\n#14 0x558b6bd51cb1 <unknown>\n#15 0x558b6c48f47c <unknown>\n#16 0x558b6c4975fb <unknown>\n#17 0x558b6c480968 <unknown>\n#18 0x558b6c49822e <unknown>\n#19 0x558b6c4688e9 <unknown>\n#20 0x558b6c4bf758 <unknown>\n#21 0x558b6c4bf8f9 <unknown>\n#22 0x558b6c4d353e <unknown>\n#23 0x7fb6d22abf2b <unknown>\n#24 0x7fb6d233f65c <unknown>\n"
       ]
     },
     "client2": {
@@ -19,13 +18,12 @@
       "procedure_name": "POLICÍA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) INICIAL, RENOVACIÓN, DUPLICADO Y LEY 14/2013",
       "status": "error",
       "url": null,
-      "last_check": "2026-12-20T14:54:24+00:00",
+      "last_check": "2026-12-20T19:14:35+00:00",
       "logs": [
-        "[14:53:51] Opening ICPPLUS home page...",
-        "[14:54:04] Selecting province 'Barcelona'...",
-        "[14:54:24] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x55d6e18f8eaa <unknown>\n#1 0x55d6e113cb15 <unknown>\n#2 0x55d6e117f141 <unknown>\n#3 0x55d6e117f341 <unknown>\n#4 0x55d6e11bc474 <unknown>\n#5 0x55d6e11baae3 <unknown>\n#6 0x55d6e11ba2f9 <unknown>\n#7 0x55d6e1175ec7 <unknown>\n#8 0x55d6e11751df <unknown>\n#9 0x55d6e1175cb1 <unknown>\n#10 0x55d6e18b347c <unknown>\n#11 0x55d6e18bb5fb <unknown>\n#12 0x55d6e18a4968 <unknown>\n#13 0x55d6e18bc22e <unknown>\n#14 0x55d6e188c8e9 <unknown>\n#15 0x55d6e18e3758 <unknown>\n#16 0x55d6e18e38f9 <unknown>\n#17 0x55d6e18f753e <unknown>\n#18 0x7f91590abf2b <unknown>\n#19 0x7f915913f65c <unknown>\n"
+        "[19:13:35] Opening ICPPLUS home page...",
+        "[19:14:35] Browser/WebDriver error: Message: timeout: Timed out receiving message from renderer: -0.001\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x55f1ff740eaa <unknown>\n#1 0x55f1fef84b15 <unknown>\n#2 0x55f1fef7475d <unknown>\n#3 0x55f1fef744ce <unknown>\n#4 0x55f1fef72a6b <unknown>\n#5 0x55f1fef72fef <unknown>\n#6 0x55f1fef7e8c6 <unknown>\n#7 0x55f1fef8fb30 <unknown>\n#8 0x55f1fef73927 <unknown>\n#9 0x55f1fef73648 <unknown>\n#10 0x55f1fef8f9fd <unknown>\n#11 0x55f1ff00223e <unknown>\n#12 0x55f1fefbdec7 <unknown>\n#13 0x55f1fefbd1df <unknown>\n#14 0x55f1fefbdcb1 <unknown>\n#15 0x55f1ff6fb47c <unknown>\n#16 0x55f1ff7035fb <unknown>\n#17 0x55f1ff6ec968 <unknown>\n#18 0x55f1ff70422e <unknown>\n#19 0x55f1ff6d48e9 <unknown>\n#20 0x55f1ff72b758 <unknown>\n#21 0x55f1ff72b8f9 <unknown>\n#22 0x55f1ff73f53e <unknown>\n#23 0x7f55358abf2b <unknown>\n#24 0x7f553593f65c <unknown>\n"
       ]
     }
   },
-  "last_run": "2026-12-20T14:54:26+00:00"
+  "last_run": "2026-12-20T19:14:37+00:00"
 }
